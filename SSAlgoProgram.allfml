@@ -1,0 +1,29 @@
+Algorithm XML Generator
+Module All Params
+Module Basic IO Params
+ModuleName:SSAlgoProgram
+IsInputImage:1
+IsInputPosCorrection:0
+IsOutputImage:1
+IsOutputState:1
+Module Custom IO Params
+inputData|输入参数|float|Input
+outputData|输出结果|float|Output
+Module Result Params
+Module Cur Result Params
+Module Hist Result Params
+Module Text Show Params
+Ui All Params
+Ui Basic IO Params
+Roi_Box:1
+Roi_Polyon:0
+Roi_SectorRing:0
+Roi_CircleCaliper:0
+Roi_LineCaliper:0
+Roi_Shield:0
+PositionCorrection:0
+DisplayText:0
+ModelSet:0
+Ui Custom Run Params
+float|area|缺陷面积|1|10000|100
+float|thred|缺陷阈值|1|255|50
