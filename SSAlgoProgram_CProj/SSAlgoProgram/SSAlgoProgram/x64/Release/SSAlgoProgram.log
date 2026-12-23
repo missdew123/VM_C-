@@ -1,0 +1,131 @@
+﻿  SharedMemory.cpp
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\SharedMemory.cpp(19,1): warning C4005: “_T”: 宏重定义
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\tchar.h(2320): message : 参见“_T”的前一个定义
+  tinyxml2.cpp
+  VmAlgModuBase.cpp
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(151,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVD_CALIPERTOOL_EDGEMODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(295,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER_TYPE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(305,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(316,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDGEOFIND_RUNNING_MODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(385,59): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(396,87): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(414,83): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(437,38): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(438,39): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(439,39): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(448,50): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(650,93): warning C4267: “参数”: 从“size_t”转换到“unsigned int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(717,82): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(718,88): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(776,78): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(777,84): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(1370,88): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(1668,80): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(1950,46): warning C4305: “初始化”: 从“unsigned int”到“float”截断
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(1951,46): warning C4305: “初始化”: 从“unsigned int”到“float”截断
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(1959,76): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(1968,75): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(2044,68): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(2056,30): warning C4267: “参数”: 从“size_t”转换到“HKA_S32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(2061,79): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(2525,43): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(2950,17): warning C4018: “<”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3035,66): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3097,17): warning C4018: “<”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3194,3): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3202,9): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3232,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3249,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3267,4): warning C4018: “>=”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3276,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3292,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3309,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3334,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3409,13): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3435,3): warning C4018: “>=”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3608,3): warning C4018: “>=”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3620,4): warning C4018: “>=”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3629,4): warning C4018: “>”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3644,3): warning C4018: “>=”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(3770,169): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4204,73): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4240,23): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4241,21): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4247,23): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4248,21): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4259,52): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4260,52): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4261,29): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4262,29): warning C4244: “=”: 从“double”转换到“HKA_F32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4472,82): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4473,76): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4478,78): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4479,80): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4508,129): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4509,130): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4510,125): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4511,126): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4694,14): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4706,16): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.cpp(4945,132): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  VmAlgModuCommon.cpp
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(151,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVD_CALIPERTOOL_EDGEMODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(295,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER_TYPE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(305,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(316,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDGEOFIND_RUNNING_MODE__”的左侧
+  VmModuleSharedMemoryBase.cpp
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModuleSharedMemoryBase.cpp(208,35): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModuleSharedMemoryBase.cpp(229,15): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  VmModule_IO.cpp
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(151,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVD_CALIPERTOOL_EDGEMODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(295,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER_TYPE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(305,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(316,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDGEOFIND_RUNNING_MODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(1075,23): warning C4267: “参数”: 从“size_t”转换到“HKA_U32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(1081,23): warning C4267: “参数”: 从“size_t”转换到“HKA_U32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(1087,21): warning C4267: “参数”: 从“size_t”转换到“HKA_U32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(1093,22): warning C4267: “参数”: 从“size_t”转换到“HKA_U32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(1099,21): warning C4267: “参数”: 从“size_t”转换到“HKA_U32”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(2457,21): warning C4018: “<”: 有符号/无符号不匹配
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModule_IO.cpp(2631,21): warning C4018: “<”: 有符号/无符号不匹配
+  AlgorithmModule.cpp
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(151,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVD_CALIPERTOOL_EDGEMODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(295,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER_TYPE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(305,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDOCR_FILTER__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\SDK\Includes\Common\VisionDesigner\MVD_AlgoParamDefine.h(316,6): warning C4091: “typedef ”: 没有声明变量时忽略“VisionDesigner::_MVDGEOFIND_RUNNING_MODE__”的左侧
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.h(14,64): warning C4275: 非 dll 接口 class“CVmAlgModuleBase”用作 dll 接口 class“CAlgorithmModule”的基
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmAlgModuBase.h(34): message : 参见“CVmAlgModuleBase”的声明
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.h(14): message : 参见“CAlgorithmModule”的声明
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.h(15,1): warning C4275: 非 dll 接口 class“CModuleSharedMemoryBase”用作 dll 接口 class“CAlgorithmModule”的基
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\common\src\VmModuleSharedMemoryBase.h(30): message : 参见“CModuleSharedMemoryBase”的声明
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.h(14): message : 参见“CAlgorithmModule”的声明
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.cpp(321,14): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.h(86,16): warning C4244: “=”: 从“int”转换到“T”，可能丢失数据
+          with
+          [
+              T=float
+          ]
+D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\SSAlgoProgram\AlgorithmModule.cpp(247): message : 查看对正在编译的函数 模板 实例化“bool CAlgorithmModule::GetSystemRunParamValue<float>(const char *,T &)”的引用
+          with
+          [
+              T=float
+          ]
+  dllmain.cpp
+    正在创建库 D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\SSAlgoProgram.lib 和对象 D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\SSAlgoProgram.exp
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 1845 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  SSAlgoProgram.vcxproj -> D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\SSAlgoProgram.dll
+  ---------------------------------
+  D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\
+  moduName:SSAlgoProgram
+  xmlPath:D:\2_project\18_VM\SSAlgoProgram\
+  xcopy "D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\*.dll" "D:\2_project\18_VM\SSAlgoProgram\" /y
+  D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\SSAlgoProgram.dll
+  复制了 1 个文件
+  xcopy "D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\*.pdb" "D:\2_project\18_VM\SSAlgoProgram\" /y
+  D:\2_project\18_VM\SSAlgoProgram_CProj\SSAlgoProgram\x64\Release\SSAlgoProgram.pdb
+  复制了 1 个文件
+  ---------------------------------
+  请按任意键继续. . . 

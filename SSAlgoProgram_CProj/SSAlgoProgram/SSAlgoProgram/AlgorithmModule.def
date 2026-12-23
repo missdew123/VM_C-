@@ -1,0 +1,5 @@
+LIBRARY "SSAlgoProgram"
+
+EXPORTS
+CreateModule
+DestroyModule

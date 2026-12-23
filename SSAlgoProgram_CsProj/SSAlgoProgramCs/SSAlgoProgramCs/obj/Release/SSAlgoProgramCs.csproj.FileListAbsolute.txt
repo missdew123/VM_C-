@@ -1,0 +1,5 @@
+D:\2_project\18_VM\SSAlgoProgram_CsProj\SSAlgoProgramCs\SSAlgoProgramCs\bin\Release\SSAlgoProgramCs.dll
+D:\2_project\18_VM\SSAlgoProgram_CsProj\SSAlgoProgramCs\SSAlgoProgramCs\bin\Release\SSAlgoProgramCs.pdb
+D:\2_project\18_VM\SSAlgoProgram_CsProj\SSAlgoProgramCs\SSAlgoProgramCs\obj\Release\SSAlgoProgramCs.csproj.CoreCompileInputs.cache
+D:\2_project\18_VM\SSAlgoProgram_CsProj\SSAlgoProgramCs\SSAlgoProgramCs\obj\Release\SSAlgoProgramCs.dll
+D:\2_project\18_VM\SSAlgoProgram_CsProj\SSAlgoProgramCs\SSAlgoProgramCs\obj\Release\SSAlgoProgramCs.pdb
