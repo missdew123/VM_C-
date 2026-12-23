@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AlgorithmParamList>
+    <ParamItem>
+        <Name>area</Name>
+        <DefaultValue>100</DefaultValue>
+    </ParamItem>
+    <ParamItem>
+        <Name>thred</Name>
+        <DefaultValue>50</DefaultValue>
+    </ParamItem>
+</AlgorithmParamList>

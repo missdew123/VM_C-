@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AlgorithmTabRoot>
+    <Tabs>
+        <Tab Name="Tab_Basic Params">
+            <Categorys>
+                <GroupLinkItem Name="ImageSourceGroup">
+                    <LinkName>ImageSourceGroup</LinkName>
+                </GroupLinkItem>
+                <Category Name="Tab_ROI Area">
+                    <Items>
+                        <GroupLinkItem Name="RoiSelectGroup">
+                            <LinkName>RoiSelectGroup</LinkName>
+                        </GroupLinkItem>
+                        <ROISelecter Name="RoiType">
+                            <Description>Shape</Description>
+                            <DisplayName>Shape</DisplayName>
+                            <Visibility>Beginner</Visibility>
+                            <AccessMode>RW</AccessMode>
+                            <FullScreenEnable>True</FullScreenEnable>
+                            <SelectType>Single</SelectType>
+                            <CustomVisible>False</CustomVisible>
+                            <ROISelection>Box</ROISelection>
+                        </ROISelecter>
+                        <GroupLinkItem Name="InheritWayGroup">
+                            <LinkName>InheritWayGroup</LinkName>
+                        </GroupLinkItem>
+                    </Items>
+                </Category>
+                <Category Name="Class Inputs">
+                    <Items>
+                        <ButtonSelecter Name="inputDatas">
+                            <Description>输入参数</Description>
+                            <DisplayName>输入参数</DisplayName>
+                            <Visibility>Beginner</Visibility>
+                            <AccessMode>O</AccessMode>
+                            <CustomVisible>True</CustomVisible>
+                            <DropOpenSetter>
+                                <TargetName>EnumEntrys</TargetName>
+                                <OperationName>GetFrontFilterTreeOperation</OperationName>
+                                <OperationParams>float</OperationParams>
+                            </DropOpenSetter>
+                            <Triggers>
+                                <Trigger>
+                                    <Property>CurValue</Property>
+                                    <Setters>
+                                        <Setter>
+                                            <OperationName>SetFilterSourceOperation</OperationName>
+                                            <OperationParams>inputData</OperationParams>
+                                        </Setter>
+                                    </Setters>
+                                </Trigger>
+                            </Triggers>
+                            <Initers>
+                                <Setter>
+                                    <TargetName>CurValue</TargetName>
+                                    <OperationName>GetSelectedFilterOperation</OperationName>
+                                    <OperationParams>inputData</OperationParams>
+                                </Setter>
+                            </Initers>
+                        </ButtonSelecter>
+                    </Items>
+                </Category>
+            </Categorys>
+        </Tab>
+        <Tab Name="Tab_Run Params">
+            <Categorys>
+                <Category Name="Tab_Run Params">
+                    <Items>
+                        <Float Name="area" NameSpace="Standard">
+                            <Description>缺陷面积</Description>
+                            <DisplayName>缺陷面积</DisplayName>
+                            <AccessMode>RW</AccessMode>
+                            <MinValue>1</MinValue>
+                            <MaxValue>10000</MaxValue>
+                            <CurValue>100</CurValue>
+                            <IncValue>0.1</IncValue>
+                        </Float>
+                        <Float Name="thred" NameSpace="Standard">
+                            <Description>缺陷阈值</Description>
+                            <DisplayName>缺陷阈值</DisplayName>
+                            <AccessMode>RW</AccessMode>
+                            <MinValue>1</MinValue>
+                            <MaxValue>255</MaxValue>
+                            <CurValue>50</CurValue>
+                            <IncValue>0.1</IncValue>
+                        </Float>
+                    </Items>
+                </Category>
+            </Categorys>
+        </Tab>
+        <Tab Name="ResultShow">
+            <Categorys>
+                <Category Name="Tab_Image Display">
+                    <Items>
+                        <ImageViewConfig Name="CheckZone">
+                            <Description>ROI</Description>
+                            <DisplayName>ROI</DisplayName>
+                            <Visibility>Beginner</Visibility>
+                            <AccessMode>O</AccessMode>
+                            <BrigdgeSetter>
+                                <TargetName>BridgeObj</TargetName>
+                                <OperationName>GetDisplayObjectOperation</OperationName>
+                                <OperationParams>ROI</OperationParams>
+                            </BrigdgeSetter>
+                        </ImageViewConfig>
+                    </Items>
+                </Category>
+            </Categorys>
+        </Tab>
+    </Tabs>
+    <BottomExcuteButtonsLeft>
+        <Button_ResetAlgoParams Name="Button_ResetAlgoParams">
+            <Visibility>Beginner</Visibility>
+            <AccessMode>O</AccessMode>
+        </Button_ResetAlgoParams>
+    </BottomExcuteButtonsLeft>
+    <BottomExcuteButtons>
+        <GroupLinkItem Name="BottomCommandGroup">
+            <LinkName>BottomCommandGroup</LinkName>
+        </GroupLinkItem>
+    </BottomExcuteButtons>
+</AlgorithmTabRoot>
